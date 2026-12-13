@@ -1,358 +1,109 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>翟瑞楓 Edward Chai — 個人履歷</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>翟瑞楓 Edward Chai｜AI 品質架構顧問</title>
+<meta name="description" content="翟瑞楓（Edward Chai），台北。39 年 ODM 硬體開發與品質管理經驗，獨立 AI 品質架構顧問：在企業用 AI 之前，先問出對的問題。">
+<link rel="canonical" href="https://ed2496.github.io/edward-chai-resume/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Edward Chai",
+  "alternateName": ["翟瑞楓"],
+  "url": "https://ed2496.github.io/edward-chai-resume/",
+  "sameAs": ["https://www.linkedin.com/in/edwardchai"],
+  "jobTitle": "Independent AI Quality Architect / 獨立 AI 品質架構顧問",
+  "description": "39 years in ODM hardware development and quality management (1987–2026); independent AI quality governance consultant based in Taipei.",
+  "address": {"@type": "PostalAddress", "addressLocality": "Taipei", "addressCountry": "TW"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Fu Jen Catholic University 輔仁大學"},
+  "knowsAbout": ["AI quality governance", "FMEA", "ODM quality audit", "Military-grade laptop validation (MIL-STD-810G/461)", "RMA root cause analysis", "Six Sigma", "ISO 9001"],
+  "hasOccupation": {"@type": "Occupation", "name": "AI Quality Architect"}
+}
+</script>
 <style>
-  :root{
-    --deep:#0B3B36;
-    --deep2:#0E4A44;
-    --primary:#0F766E;
-    --teal:#0D9488;
-    --accent:#14B8A6;
-    --accent-bright:#2DD4BF;
-    --mint:#BFE9E2;
-    --ice:#EAF7F4;
-    --ink:#21312F;
-    --sub:#5E7370;
-    --faint:#9FC4BD;
-    --card:#FFFFFF;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;
-    background:linear-gradient(160deg,var(--deep) 0%,var(--primary) 45%,var(--teal) 100%);
-    background-attachment:fixed;
-    color:var(--ink);
-    line-height:1.7;
-    min-height:100vh;
-  }
-  /* ===== 導覽列 ===== */
-  nav{
-    position:fixed;top:0;left:0;right:0;z-index:100;
-    display:flex;justify-content:space-between;align-items:center;
-    padding:16px 5%;
-    background:rgba(11,59,54,.82);
-    backdrop-filter:blur(12px);
-    border-bottom:1px solid rgba(45,212,191,.25);
-  }
-  .nav-brand{color:#fff;font-weight:700;font-size:1.05rem;letter-spacing:1px;text-decoration:none;}
-  .nav-brand span{color:var(--accent-bright);font-weight:400;font-size:.85rem;margin-left:8px;}
-  .nav-links{display:flex;gap:28px;}
-  .nav-links a{color:var(--mint);text-decoration:none;font-size:.9rem;transition:color .25s;}
-  .nav-links a:hover{color:var(--accent-bright);}
-  /* ===== Hero ===== */
-  header{
-    padding:150px 5% 90px;
-    max-width:1100px;margin:0 auto;
-    position:relative;
-  }
-  .hero-badge{
-    display:inline-block;padding:6px 16px;border-radius:999px;
-    border:1px solid var(--accent-bright);color:var(--accent-bright);
-    font-size:.8rem;letter-spacing:3px;margin-bottom:26px;
-  }
-  h1{color:#fff;font-size:3.2rem;font-weight:800;letter-spacing:2px;line-height:1.2;}
-  h1 .en{color:var(--accent-bright);font-size:1.4rem;font-weight:400;letter-spacing:4px;display:block;margin-top:10px;}
-  .hero-title{color:var(--mint);font-size:1.1rem;margin-top:18px;letter-spacing:1px;}
-  .hero-title strong{color:#fff;}
-  .hero-contact{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;color:var(--faint);font-size:.9rem;}
-  .hero-contact span::before{content:"◆";color:var(--accent-bright);font-size:.6rem;margin-right:8px;vertical-align:middle;}
-  .hero-deco{
-    position:absolute;right:-120px;top:60px;width:420px;height:420px;
-    border-radius:50%;border:1px solid rgba(45,212,191,.28);pointer-events:none;
-  }
-  .hero-deco::after{
-    content:"";position:absolute;inset:60px;border-radius:50%;
-    border:1px solid rgba(45,212,191,.18);
-  }
-  /* ===== 版面 ===== */
-  main{max-width:1100px;margin:0 auto;padding:0 5% 80px;display:flex;flex-direction:column;gap:44px;}
-  section{
-    background:var(--card);
-    border-radius:18px;
-    padding:44px 48px;
-    box-shadow:0 18px 50px rgba(4,38,34,.35);
-  }
-  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;}
-  .sec-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--accent),transparent);}
-  .sec-head h2{color:var(--primary);font-size:1.35rem;letter-spacing:2px;}
-  .sec-head em{color:var(--faint);font-style:normal;font-size:.75rem;letter-spacing:3px;text-transform:uppercase;}
-  /* 摘要 */
-  .summary p{margin-bottom:14px;color:var(--ink);font-size:.98rem;}
-  .summary p:last-child{margin-bottom:0;}
-  /* 能力 */
-  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;}
-  .skill{
-    background:var(--ice);border-radius:12px;padding:22px 24px;
-    border-left:4px solid var(--accent);transition:transform .25s, box-shadow .25s;
-  }
-  .skill:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(15,118,110,.18);}
-  .skill h3{color:var(--primary);font-size:1rem;margin-bottom:8px;}
-  .skill p{color:var(--sub);font-size:.86rem;line-height:1.65;}
-  /* 時間軸 */
-  .timeline{position:relative;padding-left:34px;}
-  .timeline::before{
-    content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;
-    background:linear-gradient(180deg,var(--accent),var(--primary));
-  }
-  .job{position:relative;padding-bottom:34px;}
-  .job:last-child{padding-bottom:0;}
-  .job::before{
-    content:"";position:absolute;left:-32px;top:7px;width:12px;height:12px;border-radius:50%;
-    background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent);
-  }
-  .job-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;}
-  .job-top h3{color:var(--ink);font-size:1.12rem;}
-  .job-top h3 small{color:var(--faint);font-weight:400;font-size:.82rem;margin-left:8px;}
-  .job-date{color:var(--primary);font-weight:700;font-size:.88rem;white-space:nowrap;}
-  .job-role{color:var(--sub);font-size:.86rem;margin:2px 0 12px;}
-  .tag{
-    display:inline-block;color:var(--primary);font-weight:700;font-size:.82rem;
-    padding-left:10px;border-left:3px solid var(--accent);margin:10px 0 4px;
-  }
-  .job ul{list-style:none;margin-top:2px;}
-  .job li{position:relative;padding-left:18px;color:var(--ink);font-size:.9rem;margin-bottom:6px;}
-  .job li::before{content:"—";position:absolute;left:0;color:var(--accent);font-weight:700;}
-  .job li b{color:var(--primary);}
-  /* 關鍵專案 */
-  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;}
-  .project{
-    background:linear-gradient(150deg,var(--deep) 0%,var(--primary) 100%);
-    border-radius:14px;padding:28px 30px;color:#fff;position:relative;overflow:hidden;
-  }
-  .project::after{
-    content:"";position:absolute;right:-40px;bottom:-40px;width:150px;height:150px;
-    border-radius:50%;border:1px solid rgba(45,212,191,.35);
-  }
-  .project h3{font-size:1.05rem;margin-bottom:2px;}
-  .project .pj-date{color:var(--accent-bright);font-size:.78rem;letter-spacing:2px;margin-bottom:12px;display:block;}
-  .project p{color:var(--mint);font-size:.86rem;line-height:1.7;}
-  /* 資訊列 */
-  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;}
-  .info-block h3{color:var(--primary);font-size:.95rem;letter-spacing:1px;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--accent);display:inline-block;}
-  .info-block p{color:var(--sub);font-size:.9rem;margin-bottom:6px;}
-  .info-block p b{color:var(--ink);font-weight:600;}
-  /* 頁尾 */
-  footer{
-    text-align:center;padding:34px 20px 44px;color:var(--faint);font-size:.85rem;letter-spacing:1px;
-  }
-  footer b{color:var(--accent-bright);font-weight:600;}
-  @media (max-width:640px){
-    h1{font-size:2.2rem;}
-    section{padding:30px 24px;}
-    .nav-links{display:none;}
-    header{padding-top:120px;}
-  }
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif;color:#0a2e28;background:#daf4f0;line-height:1.65}
+main{max-width:760px;margin:0 auto;padding:18px 16px 40px}
+header{background:#fff;border:1px solid #7acdb8;border-radius:10px;padding:16px;margin-bottom:14px}
+h1{font-size:1.5rem;margin:0}h1 small{display:block;font-size:.95rem;color:#1aa780;font-weight:600;margin-top:4px}
+.tag{margin:.6rem 0 0;font-size:1.05rem}
+h2{font-size:1.1rem;margin:1.6rem 0 .5rem;padding:.35rem .6rem;background:#aae1d4;border-left:6px solid #1aa780;border-radius:4px}
+section{background:#fff;border:1px solid #aae1d4;border-radius:8px;padding:10px 14px}
+ul{padding-left:1.2rem;margin:.4rem 0}li{margin:.25rem 0}
+.role{font-weight:700;margin-top:.8rem}.when{color:#2f6f62;font-size:.9rem}
+.en{color:#1d5c50;font-size:.95rem}
+a{color:#0d7a5f}footer{font-size:.8rem;color:#2f6f62;margin-top:1.6rem}
 </style>
 </head>
 <body>
-
-<nav>
-  <a class="nav-brand" href="#top">翟瑞楓<span>EDWARD CHAI</span></a>
-  <div class="nav-links">
-    <a href="#summary">專業摘要</a>
-    <a href="#skills">核心能力</a>
-    <a href="#experience">工作經歷</a>
-    <a href="#projects">關鍵專案</a>
-    <a href="#info">背景資訊</a>
-  </div>
-</nav>
-
-<header id="top">
-  <div class="hero-deco"></div>
-  <span class="hero-badge">PROFESSIONAL RESUME</span>
-  <h1>翟瑞楓<span class="en">EDWARD CHAI</span></h1>
-  <p class="hero-title"><strong>資深硬體工程與營運管理專家</strong>　｜　<strong>AI 治理與組織診斷顧問</strong></p>
-  <div class="hero-contact">
-    <span>[城市, 國家]</span>
-    <span>[手機號碼]</span>
-    <span>[電子郵件]</span>
-    <span>[LinkedIn 網址]</span>
-  </div>
+<main>
+<header>
+  <h1>翟瑞楓 Edward Chai<small>獨立 AI 品質架構顧問｜Independent AI Quality Architect｜台北</small></h1>
+  <p class="tag">在企業用 AI 之前，先問出對的問題。<br><span class="en">Ask the right questions before you deploy AI.</span></p>
 </header>
 
-<main>
+<h2>簡介 About</h2>
+<section>
+  <p>翟瑞楓（英文名 Edward Chai），39 年硬體開發與品質管理經驗（1987–2026）：IC 銷售、板卡製造、伺服器、網路產品營運、軍規筆電驗證，到 AI 品質數據工作流。2026 年 4 月自和碩聯合科技退休後，擔任獨立 AI 品質架構顧問，專注 AI 化評估與 AI 品質治理。</p>
+  <p class="en">Edward Chai (翟瑞楓) has 39 years of experience in hardware development and quality management (1987–2026), spanning IC sales, board manufacturing, servers, network products and military-grade laptop validation. After retiring from Pegatron in April 2026, he works as an independent AI quality architect focused on AI-readiness assessment and AI quality governance.</p>
+</section>
 
-  <section id="summary" class="summary">
-    <div class="sec-head"><h2>專業摘要</h2><em>Professional Summary</em></div>
-    <p>橫跨 40 年硬體與系統產業的資深領導者，歷經 IC 設計、電腦系統、消費性電子及軍規產品領域。職業生涯貫穿研發、產品企劃、供應鏈管理、品質系統與營運管理，具備從基層工程師到事業體經營者的完整視角。</p>
-    <p>近十年專注於組織治理與流程自動化，結合深厚的工程直覺與數據分析能力，發展出獨特的「組織診斷」方法論，能有效鑑識並重塑「零決策、零責任、零錯誤」的失能組織結構。近年更將此經驗與 AI 結合，致力於建立企業導入 AI 前的風險評估框架與品質治理基礎。</p>
-  </section>
+<h2>經歷 Experience</h2>
+<section>
+  <div class="role">獨立 AI 品質架構顧問 <span class="when">2026/5–迄今</span></div>
+  <ul>
+    <li>「AI 做 90%、AI 交叉查 9%、人決定最後 1%」的品質數據流程，在約 2,000 筆短視頻與 AI 新聞上運行並持續疊代。</li>
+    <li>多模型偏差探測（MMP）：12 個模型並排交叉校準，建立模型偏差病理碼表。</li>
+    <li>AI 搜尋能見度（GEO）監測工具原型。</li>
+  </ul>
 
-  <section id="skills">
-    <div class="sec-head"><h2>核心能力</h2><em>Core Competencies</em></div>
-    <div class="skills">
-      <div class="skill">
-        <h3>營運管理與策略轉型</h3>
-        <p>事業體全面營運、商業模式轉型、組織重整與危機處理、跨國團隊建立與領導（最多 150 人）。</p>
-      </div>
-      <div class="skill">
-        <h3>產品開發與專案管理</h3>
-        <p>產品生命週期管理、硬體／韌體開發、專案救援、成本控制與設計優化，交付 Dell、Sony、Motorola、HP 等國際客戶專案。</p>
-      </div>
-      <div class="skill">
-        <h3>品質系統與治理</h3>
-        <p>ISO 9001、六標準差黑帶、FMEA、8D、平衡計分卡。專精以數據分析進行根本原因分析（RCA）與組織流程診斷。</p>
-      </div>
-      <div class="skill">
-        <h3>AI 治理與自動化</h3>
-        <p>Sustaining Governance Automation（SGA）框架開發者，擅長將經驗與流程程式碼化，建立數據驅動的管理模型（MBB、Grassroots Tragedy 模型）。</p>
-      </div>
-      <div class="skill">
-        <h3>溝通與談判</h3>
-        <p>中英文流利，長期與國際頂尖客戶進行技術與商業談判，成功化解供應鏈危機與客戶衝突。</p>
-      </div>
-    </div>
-  </section>
+  <div class="role">和碩聯合科技 Pegatron BU10 <span class="when">2014/1–2026/4（退休）</span></div>
+  <ul>
+    <li>Project Manager, Validation &amp; Certification（2014 起，實務為全專案 System Issue Manager 與認證經理）；EE 量產品質 PM（2019/9 起）。</li>
+    <li>入職即接手 3 個延宕的 Dell 軍規筆電專案（558 個 bug）：2 個月內掌握 BIOS 與 Drivers list、建立 image 版本管控，6 個月內量產。</li>
+    <li>12 年管理 14 個 Dell Rugged 專案世代（MIL-STD-810G／461），從 11,000+ 筆 issue 歸納出 929 條 root cause。</li>
+    <li>建立 Sustain QTC 團隊與 RCA 團隊；2018 年量產上市 8 個平台、維持 13 個平台出貨，非 Dell 專案（平板與手機）全年 12K 台零客訴。</li>
+    <li>2025/2–2026/4：把 PM 日常工作 AI 模組化（會議紀錄、追蹤、bug、日報週報、費用分攤、郵件分析），在數千筆資料上實際運行。</li>
+  </ul>
 
-  <section id="experience">
-    <div class="sec-head"><h2>工作經歷</h2><em>Professional Experience</em></div>
-    <div class="timeline">
+  <div class="role">Syabas Technical（香港／深圳）<span class="when">2010–2013</span></div>
+  <ul>
+    <li>Production Director（營運與售後服務）。美國 8K 訂單取消後面對 62 家供應商，8 週止血。</li>
+    <li>9,000 台庫存經香港微型重工線轉為貼牌業務，一年後庫存完全清空。</li>
+  </ul>
 
-      <div class="job">
-        <div class="job-top">
-          <h3>和碩聯合科技<small>Pegatron Corporation ｜ 台灣</small></h3>
-          <span class="job-date">2014 – 2026</span>
-        </div>
-        <p class="job-role">Sustaining EE PM / 驗證經理</p>
-        <span class="tag">專案救援與危機處理</span>
-        <ul>
-          <li>2014 年臨危受命，於六個月內成功接手並推動<b>三個延誤三個月以上的 Dell 軍規專案</b>進入量產，主導 <b>558 個 Bug</b> 的修復與驗證。</li>
-          <li>一人完成軍規平板 EVT 階段 <b>33 台樣品</b>的組裝、測試與出貨，並建立完整的技術支援文檔。</li>
-        </ul>
-        <span class="tag">品質系統與數據治理</span>
-        <ul>
-          <li>建立 Issue 追蹤紀律（Escalation System），審計 VAST 系統中 <b>11,000+ 筆問題紀錄</b>，透過數據分析將有效根因分析率從不足一成提升為可管理的治理框架。</li>
-          <li>建立 Sustaining QTC 團隊，優化 BU10 的人力資源配置。</li>
-        </ul>
-        <span class="tag">供應鏈與成本管理</span>
-        <ul>
-          <li>成功更換不合格供應商，在提升品質的同時，將關鍵觸控屏成本從每片 <b>1,500 美元降低至 950 美元</b>。</li>
-        </ul>
-      </div>
+  <div class="role">普誠科技／正崴精密 Foxlink <span class="when">2007–2010</span></div>
+  <ul><li>策略產品企劃／藍牙耳機 PM：Motorola 藍牙耳機成本由 21 美元降至 5 美元（台灣設計、東莞生產）。</li></ul>
 
-      <div class="job">
-        <div class="job-top">
-          <h3>Syabas Technology Inc.<small>深圳, 中國</small></h3>
-          <span class="job-date">2010 – 2013</span>
-        </div>
-        <p class="job-role">營運長（COO）</p>
-        <span class="tag">商業模式轉型與庫存去化</span>
-        <ul>
-          <li>成功說服管理層從自有品牌轉型為 <b>ODM/OEM 貼牌模式</b>，將 <b>9,000 台滯銷庫存機上盒</b>透過微型生產線改裝，轉化為每月 10K–30K 的穩定訂單，並透過預收 30% 訂金模式，顯著改善公司現金流。</li>
-        </ul>
-        <span class="tag">危機管理與組織重整</span>
-        <ul>
-          <li>上任半年內果斷處理並完成大規模組織重整。</li>
-          <li>成功化解因 8,000 台訂單取消而引發的 <b>63 家供應商求償危機</b>，穩定供應鏈。</li>
-        </ul>
-      </div>
+  <div class="role">英業達集團（英保達）<span class="when">2001–2007</span></div>
+  <ul>
+    <li>New Product Advance VP，檳城數位家電事業部負責人（150 人）；六標準差黑帶。</li>
+    <li>SONY USB 隨身碟 3 個月量產，全球第二家量產；處理 SONY 出貨調包危機，赴東京提出 root cause 與 CAPA。</li>
+    <li>2005 年檳城 MovieBeam 產測全自動化；DLO iPod Dock 兩年 6–7 個產品量產，年毛利 1,000 萬台幣，全公司唯一獲利事業部。</li>
+    <li>2001 年千鄉萬才黃羊川計畫：回收電腦組裝線與 Linux 架構，親自向溫世仁展示。</li>
+  </ul>
 
-      <div class="job">
-        <div class="job-top">
-          <h3>正崴精密 / 普誠科技 / 瑞薩<small>Renesas ｜ 台灣</small></h3>
-          <span class="job-date">2007 – 2010</span>
-        </div>
-        <p class="job-role">產品企劃 / PM</p>
-        <ul>
-          <li>負責與瑞薩合作的電視晶片產品企劃與市場推廣。</li>
-          <li>參與 Google Phone 與高通合作專案。</li>
-          <li>於 Motorola PM 部門，成功完成兩項藍牙耳機專案並進入量產。</li>
-        </ul>
-      </div>
+  <div class="role">神達電腦 MiTAC <span class="when">1998–2001</span></div>
+  <ul><li>專業 PM／ISO 種子教師／Crisis Manager；客戶包括 HP、Compaq、Sun Microsystems。Sun Ray（Java Station）電源冒煙事件，10 個月三階段檢討後完成 62K 台全球回收；cost-down 專案成本降低約 10%。</li></ul>
 
-      <div class="job">
-        <div class="job-top">
-          <h3>英業達<small>Inventec ｜ 台灣・馬來西亞</small></h3>
-          <span class="job-date">2001 – 2007</span>
-        </div>
-        <p class="job-role">PM / 事業部主管</p>
-        <span class="tag">事業開發與團隊建立</span>
-        <ul>
-          <li>成功導入 Sony 訂單，於兩個月內建立 <b>22 人事業部團隊</b>。</li>
-          <li>派駐馬來西亞廠，領導 <b>150 人的數位家電事業部</b>，並招募 20 位印度籍軟體人員，建立生產自動化團隊。</li>
-        </ul>
-        <span class="tag">品質與社會專案</span>
-        <ul>
-          <li>主導「千鄉萬才」計畫，利用回收電腦建立遠程 Linux 教學與電子商務平台。</li>
-          <li>取得<b>六標準差黑帶</b>認證。</li>
-        </ul>
-      </div>
+  <div class="role">海智國際 HIZON（Director）／新眾電腦／華隆微電子 <span class="when">1992–1998</span></div>
+  <ul><li>MIDI 音源卡、電腦卡拉 OK 模組（遊覽車、電子花車、漁船市場）；ISDN 影像電話與 MPEG 解壓卡；顯示與聲卡晶片產品企劃，生產並經銷 Burr-Brown dual DAC（Burr-Brown 為客戶）。</li></ul>
 
-      <div class="job">
-        <div class="job-top">
-          <h3>神達電腦<small>MiTAC ｜ 台灣</small></h3>
-          <span class="job-date">1999 – 2001</span>
-        </div>
-        <p class="job-role">PM</p>
-        <ul>
-          <li>擔任 <b>ISO 9000 種子成員</b>，負責品質系統導入與維護。</li>
-          <li>負責處理 62K 產品召回案的危機管理與後續改善。</li>
-        </ul>
-      </div>
+  <div class="role">博泰電腦 PROTAC <span class="when">1989–1993</span></div>
+  <ul><li>產品開發部經理／生產技術經理。在德國杜塞多夫建立倉儲、組裝與售服，386 與 XT barebone 組裝出貨東德；XT 主機板在東莞生產（1991 年建立東莞主機板產線，月產 500K）；1990 年提案並完成鑫民 × 博泰合資，成立驊訊；1991 年把壞 bank DRAM 再利用為 VGA 記憶體。</li></ul>
 
-      <div class="job">
-        <div class="job-top">
-          <h3>博泰電腦<small>Protec ｜ 台灣</small></h3>
-          <span class="job-date">1989 – 1992</span>
-        </div>
-        <p class="job-role">研發工程師 / 創始團隊成員</p>
-        <ul>
-          <li>開發 Trident VGA 卡，以創新的 <b>8-bit 免驅動設計</b>搶佔全球市場。</li>
-          <li>主導任天堂遊戲卡的「99 合 1」技術，大幅降低生產成本，為公司創造巨大利潤。</li>
-          <li>成功複製 SEGA 遊戲機主板，並透過硬體修改植入關鍵功能。</li>
-          <li>赴德國支援成立分公司，建立歐洲市場的技術支援體系。</li>
-        </ul>
-      </div>
+  <div class="role">日致／國聯 <span class="when">1987–1988</span></div>
+  <ul><li>化工原料業務；IC 銷售（EPROM／DRAM）。</li></ul>
+</section>
 
-    </div>
-  </section>
+<h2>學歷 Education</h2>
+<section><ul><li>輔仁大學 化學系（1980–1985）｜Fu Jen Catholic University, Chemistry</li></ul></section>
 
-  <section id="projects">
-    <div class="sec-head"><h2>特殊事蹟與關鍵專案</h2><em>Key Projects</em></div>
-    <div class="projects">
-      <div class="project">
-        <h3>AI 治理框架開發</h3>
-        <span class="pj-date">2025 – 2026 ｜ SGA 組織治理自動化</span>
-        <p>鑒於企業導入 AI 的風險，以自身 40 年經驗與 FMEA 方法論，獨立開發「組織治理自動化（SGA）」框架，內含 MBB 等分析模型，能有效鑑識組織內部的權力敘事與責任外包行為，為企業 AI 轉型提供風險防線。</p>
-      </div>
-      <div class="project">
-        <h3>Dell 軍規產品線品質建立</h3>
-        <span class="pj-date">2014 – 2026 ｜ Pegatron × Dell Rugged</span>
-        <p>為 Dell Rugged 產品線建立從研發到量產的完整品質追蹤與問題解決體系，成功應對並解決上千個設計與製程問題，確保產品符合 MIL-STD-810G 軍規標準。</p>
-      </div>
-    </div>
-  </section>
+<h2>聯絡 Contact</h2>
+<section><ul><li>LinkedIn：<a href="https://www.linkedin.com/in/edwardchai" rel="me">linkedin.com/in/edwardchai</a></li></ul></section>
 
-  <section id="info">
-    <div class="sec-head"><h2>背景資訊</h2><em>Background</em></div>
-    <div class="info-grid">
-      <div class="info-block">
-        <h3>教育背景</h3>
-        <p><b>[大學名稱]</b></p>
-        <p>化學系 學士 ｜ 台灣</p>
-      </div>
-      <div class="info-block">
-        <h3>語言能力</h3>
-        <p><b>中文</b>（母語）</p>
-        <p><b>英文</b>（流利）</p>
-      </div>
-      <div class="info-block">
-        <h3>專業認證</h3>
-        <p><b>六標準差黑帶</b>（6σ Black Belt）</p>
-        <p><b>ISO 9000</b> 內部稽核員</p>
-      </div>
-    </div>
-  </section>
-
+<footer>最後更新：2026-12-14｜本頁內容依本人確認之事實清單 facts_v1.5 撰寫。</footer>
 </main>
-
-<footer>
-  翟瑞楓 <b>Edward Chai</b> ｜ 資深硬體工程與營運管理專家 ｜ AI 治理與組織診斷顧問
-</footer>
-
 </body>
 </html>
